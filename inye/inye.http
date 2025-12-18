@@ -1,0 +1,6 @@
+@inye_HostAddress = http://localhost:5219
+
+GET {{inye_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
